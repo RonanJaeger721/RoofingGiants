@@ -1,0 +1,63 @@
+# Roofing Giants & Ceiling Giants
+
+A locally built, two-brand website prepared for GitHub and Vercel. Not published.
+
+## Run
+
+Use Node.js 20 or later. No package installation or third-party runtime libraries are required.
+
+```sh
+npm run dev
+```
+
+Open http://127.0.0.1:4173. Routes: `/`, `/roofing`, `/ceiling`.
+
+```sh
+npm run check
+npm run build
+```
+
+The build produces `dist/`, including independently addressable roofing and ceiling routes. The included `vercel.json` specifies the build and output directory. Connect the supplied GitHub repository when authorised; no account, domain or deployment has been changed.
+
+## Content and assets
+
+- Red `#FB0506` and navy `#090E38` carry the original flyer colour sampling from this project.
+- Roofing logo extracted from the supplied original artwork. Ceiling Giants uses a typographic identity pending a supplied official logo.
+- Shared phone numbers and address were explicitly approved: +263 78 922 1617, +263 77 725 9302, 56 Edinburgh Road, Vainona, Harare.
+- Roofing email comes from the supplied flyer: roofinggiantsmarketing@gmail.com.
+- Ceiling scope is limited to decorative stretch ceilings, as approved. Images are presented as design examples; no invented project locations, dates, testimonials, guarantees or counts.
+- Photographs remain natural, with optimised WebP copies. Full-image gallery uses `object-fit: contain`. Contextual website compositions crop photographs; the gallery reveals their entire original frame.
+- The supplied film is cropped to its central landscape content to remove the baked-in black bands. Playback is user-controlled; no autoplay audio.
+- Local Inter fonts are bundled. Their licence is in `assets/Inter-LICENSE.txt`.
+
+## Functional boundaries
+
+The enquiry form validates required fields and prepares a WhatsApp message with the active brand, service, name, location and optional notes. The visitor reviews and sends it in WhatsApp. It does not claim delivery, send automatically, store personal data or depend on an unconfigured form endpoint. Calls and roofing email use direct links.
+
+No analytics, tracking pixels, fabricated social account links, admin system or payments were added. Any future integrations, additional ceiling services, official ceiling logo and domain configuration can be added once supplied.
+
+## Design direction
+
+Three opening concepts were considered:
+
+1. **Split photographic portal (chosen):** two unmistakable brand worlds, distinct authentic subjects, immediate route choice. On phones the two worlds stack vertically. It adds one deliberate decision before the complete brand page, matching the requested journey.
+2. **Exterior-to-interior scroll reveal:** one shared building as a visual transition. Rejected because matching exterior/interior assets of the same building were not supplied.
+3. **Large brand switcher over one immersive scene:** fast access, but the inactive identity would be less discoverable.
+
+Primary methods: ST-05 split entry, ST-06 reversible scroll scenes, ST-08 contextual enquiries. Roofing has structural typography and project footage; ceilings use lighter typography, an arched room composition and a full-height botanical scene. Glass is restricted to navigation and photographic labels. No unnecessary WebGL, cursor replacement or scroll hijacking.
+
+## Validation performed
+
+- JavaScript syntax and production build pass.
+- Three routes checked in the local browser at 320, 360, 375, approximately 390, 430, 768, 1024, 1366 and 1920 CSS pixel widths: no horizontal overflow or broken loaded main images.
+- Rendered screenshots reviewed for the portal, both heroes, mobile navigation, services, scroll story, gallery, enquiry and film.
+- Geometry review of the roofing hero at approximately 390, 1440 and 1728 widths found no spacing issues in the measured scope. This is not an audit of every element.
+- Brand switching and browser back verified. Same-page anchor navigation preserves service selections after fixing its history handling.
+- Gallery open, next, close and focus restoration checked. Native dialog supplies keyboard dismissal and focus containment.
+- Mobile menu open and link close checked; Escape handling is implemented.
+- Video playback verified: 576 × 324, approximately 83.4 seconds, no media error.
+- Enquiry handoff verified with sample data: correct brand, service and phone destination. No message sent. Required-field validation and whitespace validation are implemented.
+- No browser console errors observed in tested flows.
+- Reduced-motion CSS and phone static-stage fallback are implemented and source-reviewed. OS-level reduced-motion emulation, network throttling, automated accessibility audits and live deployment checks were not performed.
+
+The local development server is kept running for review. Stop it from its terminal with Ctrl+C when no longer needed.
