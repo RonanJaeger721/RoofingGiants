@@ -71,3 +71,10 @@ Ceiling business source: https://www.facebook.com/glorioushomes263 (profile desc
 
 Official logo source: https://www.facebook.com/photo/?fbid=1648999577237110&set=a.374032431400504
 Installation photographs: Facebook photo IDs 1686644703472597 and 1686644700139264. Cropped logo and optimised image copies preserve the originals. No Facebook content was posted or modified.
+
+
+## Opening motion and panel identity
+
+The two portal panels carry their official logos, explicit section labels and direct entry links. The headline uses a sub-second word reveal; panels ease in by 14 pixels. Background photographs use a finite two-second transform each: roofing first, then ceiling. Pointer or keyboard choice cancels the automatic handoff; route cleanup cancels timers and animations. Reduced motion disables the automatic sequence and transformations. The brand pages retain their approved layouts.
+
+Verified locally at 320, 360, approximately 390, 430, 768, 1440 and 1728 CSS pixels: no horizontal overflow and both panel logos loaded. Browser navigation into the roofing route passed with no console errors. Isolated motion checks covered the two-second duration, finite handoff, keyboard override and reduced-motion branch. OS-level reduced-motion emulation was not performed.
