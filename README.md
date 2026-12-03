@@ -23,7 +23,7 @@ The build produces `dist/`, including independently addressable roofing and ceil
 
 - Red `#FB0506` and navy `#090E38` carry the original flyer colour sampling from this project.
 - Roofing logo extracted from the supplied original artwork. The official Ceiling Giants logo was obtained from its Facebook profile on 3 December 2026.
-- Shared phone numbers and address were explicitly approved: +263 78 922 1617, +263 77 725 9302, 56 Edinburgh Road, Vainona, Harare.
+- Shared phone numbers and address were explicitly approved: +263 78 922 1617, +263 77 725 9302, 56 Edinburgh Road, Borrowdale, Harare.
 - Roofing email comes from the supplied flyer: roofinggiantsmarketing@gmail.com.
 - Ceiling scope now includes gypsum, PVC, suspended and acoustic ceilings, repairs, custom designs and the previously supplied decorative stretch ceilings. These services were checked on the official Facebook page on 3 December 2026. Images are presented as design examples; no invented project locations, dates, testimonials, guarantees or counts.
 - Photographs remain natural, with optimised WebP copies. Full-image gallery uses `object-fit: contain`. Contextual website compositions crop photographs; the gallery reveals their entire original frame.
@@ -78,3 +78,14 @@ Installation photographs: Facebook photo IDs 1686644703472597 and 16866447001392
 The two portal panels carry their official logos, explicit section labels and direct entry links. The headline uses a sub-second word reveal; panels ease in by 14 pixels. Background photographs use a finite two-second transform each: roofing first, then ceiling. Pointer or keyboard choice cancels the automatic handoff; route cleanup cancels timers and animations. Reduced motion disables the automatic sequence and transformations. The brand pages retain their approved layouts.
 
 Verified locally at 320, 360, approximately 390, 430, 768, 1440 and 1728 CSS pixels: no horizontal overflow and both panel logos loaded. Browser navigation into the roofing route passed with no console errors. Isolated motion checks covered the two-second duration, finite handoff, keyboard override and reduced-motion branch. OS-level reduced-motion emulation was not performed.
+
+
+## Roofing Facebook content and contact correction — 3 December 2026
+
+Source: https://www.facebook.com/profile.php?id=100084081586925. The profile and featured posts confirm Chromadek and IBR roofing for homes, schools and commercial properties, plus concrete tiles and Q tiles. Added those material details and an aligned tile-roofing enquiry option. No old offers, payment plans or unsupported performance claims were carried across.
+
+Original tile installation photograph: https://www.facebook.com/photo.php?fbid=1065338396278870. Saved as roof-tile-installation.webp with natural framing and colour, replacing the gallery framework view already shown in the scroll story. No synthetic edits or subject removal.
+
+User confirmed the shared WhatsApp number 0777 259 302 (international link 263777259302) and the website address 56 Edinburgh Road, Borrowdale, Harare. Those explicit details override older Facebook addresses. Both brand enquiry forms and visible WhatsApp links use that destination. The alternate telephone and Jaeger Media footer contact remain separate.
+
+Verified locally: both brand enquiry forms prepare messages to 263777259302; the new full-frame tile photograph loads in the gallery; homepage and ceiling contact page have no horizontal overflow at approximately 390px; no console errors observed. No WhatsApp message was sent.
