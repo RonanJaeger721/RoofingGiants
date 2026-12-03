@@ -1,6 +1,6 @@
 # Roofing Giants & Ceiling Giants
 
-A locally built, two-brand website prepared for GitHub and Vercel. Not published.
+A two-brand website published at https://roofing-giants.vercel.app and connected to https://github.com/RonanJaeger721/RoofingGiants.
 
 ## Run
 
@@ -22,10 +22,10 @@ The build produces `dist/`, including independently addressable roofing and ceil
 ## Content and assets
 
 - Red `#FB0506` and navy `#090E38` carry the original flyer colour sampling from this project.
-- Roofing logo extracted from the supplied original artwork. Ceiling Giants uses a typographic identity pending a supplied official logo.
+- Roofing logo extracted from the supplied original artwork. The official Ceiling Giants logo was obtained from its Facebook profile on 3 December 2026.
 - Shared phone numbers and address were explicitly approved: +263 78 922 1617, +263 77 725 9302, 56 Edinburgh Road, Vainona, Harare.
 - Roofing email comes from the supplied flyer: roofinggiantsmarketing@gmail.com.
-- Ceiling scope is limited to decorative stretch ceilings, as approved. Images are presented as design examples; no invented project locations, dates, testimonials, guarantees or counts.
+- Ceiling scope now includes gypsum, PVC, suspended and acoustic ceilings, repairs, custom designs and the previously supplied decorative stretch ceilings. These services were checked on the official Facebook page on 3 December 2026. Images are presented as design examples; no invented project locations, dates, testimonials, guarantees or counts.
 - Photographs remain natural, with optimised WebP copies. Full-image gallery uses `object-fit: contain`. Contextual website compositions crop photographs; the gallery reveals their entire original frame.
 - The supplied film is cropped to its central landscape content to remove the baked-in black bands. Playback is user-controlled; no autoplay audio.
 - Local Inter fonts are bundled. Their licence is in `assets/Inter-LICENSE.txt`.
@@ -34,7 +34,7 @@ The build produces `dist/`, including independently addressable roofing and ceil
 
 The enquiry form validates required fields and prepares a WhatsApp message with the active brand, service, name, location and optional notes. The visitor reviews and sends it in WhatsApp. It does not claim delivery, send automatically, store personal data or depend on an unconfigured form endpoint. Calls and roofing email use direct links.
 
-No analytics, tracking pixels, fabricated social account links, admin system or payments were added. Any future integrations, additional ceiling services, official ceiling logo and domain configuration can be added once supplied.
+No analytics, tracking pixels, fabricated social account links, admin system or payments were added. Any future integrations, additional ceiling services, domain configuration can be added once supplied.
 
 ## Design direction
 
@@ -61,3 +61,13 @@ Primary methods: ST-05 split entry, ST-06 reversible scroll scenes, ST-08 contex
 - Reduced-motion CSS and phone static-stage fallback are implemented and source-reviewed. OS-level reduced-motion emulation, network throttling, automated accessibility audits and live deployment checks were not performed.
 
 The local development server is kept running for review. Stop it from its terminal with Ctrl+C when no longer needed.
+
+
+## 3 December 2026 refinement
+
+The opening now uses centered glass brand choices over a photographic background. Keyboard focus and pointer entry preview the selected brand background; reduced motion removes transitions. The original full brand journeys remain.
+
+Ceiling business source: https://www.facebook.com/glorioushomes263 (profile description and December post). The current profile and December post confirm 56 Edinburgh Road; older gallery flyers list Finsure House, so the current agreed Edinburgh Road address was retained. No historical offer, warranty, rating or unverified claim was carried into the website.
+
+Official logo source: https://www.facebook.com/photo/?fbid=1648999577237110&set=a.374032431400504
+Installation photographs: Facebook photo IDs 1686644703472597 and 1686644700139264. Cropped logo and optimised image copies preserve the originals. No Facebook content was posted or modified.
