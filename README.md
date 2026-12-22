@@ -89,3 +89,8 @@ Original tile installation photograph: https://www.facebook.com/photo.php?fbid=1
 User confirmed the shared WhatsApp number 0777 259 302 (international link 263777259302) and the website address 56 Edinburgh Road, Borrowdale, Harare. Those explicit details override older Facebook addresses. Both brand enquiry forms and visible WhatsApp links use that destination. The alternate telephone and Jaeger Media footer contact remain separate.
 
 Verified locally: both brand enquiry forms prepare messages to 263777259302; the new full-frame tile photograph loads in the gallery; homepage and ceiling contact page have no horizontal overflow at approximately 390px; no console errors observed. No WhatsApp message was sent.
+
+
+## Ceiling project gallery and films, 23 December 2026
+
+The ceiling page has a Recent projects section (nine client photographs supplied on 20 December 2026) and two silent films cut from client footage. The earlier decorative gallery follows it unchanged under #designs. Photographs are uncropped, compressed copies of the originals with no retouching or generated imagery. The hall photographs show the same building at different stages, matched by its green walls, steel columns, brick opening and windows. The films omit the original soundtrack because the music licence is unknown.
