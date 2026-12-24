@@ -161,3 +161,19 @@ body[data-brand=portal] .portal-call{border-color:#ffffff90}
 @media(hover:hover) and (pointer:fine){.recent-tile:hover .project-photo img{transform:scale(1.035)}.recent-tile:hover .project-open{background:var(--red);color:white}}
 @media(max-width:1150px){.film-pair{gap:20px}}
 @media(max-width:760px){.recent-gallery{gap:30px 14px}.recent-wide,.recent-std{grid-column:span 12}.recent-tall{grid-column:span 6}.film-pair{justify-content:start;gap:14px}.film-pair figcaption{font-size:.8rem}}
+
+.guide-links{display:flex;flex-wrap:wrap;gap:1.25rem 3rem;margin-top:3rem}
+.guide-body .intro-grid{border-top:1px solid #80808055;padding:3rem 0}
+.guide-body h2,.guide-projects h2{font-size:clamp(2rem,3.8vw,4.5rem);line-height:1.04}
+.guide-body .intro-body>p{margin-bottom:0}
+.guide-projects{padding-top:0}
+.guide-photos{display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:1rem;margin:2rem 0}
+.guide-photos img{width:100%;height:clamp(14rem,25vw,33rem);object-fit:cover}
+.service-guide .hero-copy h1{font-size:clamp(2.2rem,4.2vw,5.4rem)}
+@media(max-width:760px){
+  .service-guide .hero-copy h1{font-size:clamp(2rem,10vw,5rem)}
+  .guide-photos{grid-template-columns:1fr 1fr;gap:.65rem}
+  .guide-photos img{height:42vw}
+  .guide-photos img:first-child{grid-column:span 2;height:65vw}
+  .guide-body .intro-grid{padding:2rem 0;gap:1rem}
+}
